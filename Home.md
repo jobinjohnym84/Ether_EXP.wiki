@@ -15,3 +15,4 @@ https://ethereum.stackexchange.com/questions/8579/how-to-use-ethereumjs-tx-js-in
 
 https://ethereum.stackexchange.com/questions/58143/problem-using-requireethereumjs-tx
 
+signed transaction - https://ethereum.stackexchange.com/questions/26999/invalid-json-rpc-response-error-for-sendtransaction-on-infura-ropsten-node-t
